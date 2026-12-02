@@ -7,8 +7,6 @@ I am a passionate Computer Systems Engenieering , driven by a curiosity for tech
 
 [![My Skills](https://skillicons.dev/icons?i=cs,html,css,python,aws,azure,git,github)](https://skillicons.dev)
 
-## Stats 📈
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dieg0sBA15&theme=transparent)](https://github.com/anuraghazra/github-readme-stats)
 
 ## 🌱 Currently Exploring
 
